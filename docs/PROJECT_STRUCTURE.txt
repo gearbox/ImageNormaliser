@@ -1,0 +1,108 @@
+ImageNormaliser/
+│
+├── 📁 Configuration & Environment
+│   ├── pyproject.toml              ⭐ Project config (Python 3.10, IOPaint 1.6.0+)
+│   ├── .env.example                ⭐ Environment template (Mac Intel optimized)
+│   ├── .python-version             ⭐ Python 3.10
+│   ├── .gitignore                  Git ignore rules
+│   └── .pre-commit-config.yaml     Pre-commit hooks (Python 3.10)
+│
+├── 📚 Documentation
+│   ├── README.md                   ⭐ Project overview
+│   ├── PROJECT_DELIVERY.md         ⭐ Complete delivery summary
+│   ├── QUICKSTART.md               ⭐ Quick start guide (Mac tips included)
+│   ├── UPDATE_SUMMARY.md           What changed in Python 3.10 / IOPaint 1.6.0
+│   ├── DEPENDENCIES.md             Complete dependency compatibility guide
+│   ├── CHANGELOG.md                Detailed change log
+│   ├── PROJECT_SETUP.md            Architecture & implementation roadmap
+│   ├── CONTRIBUTING.md             Contribution guidelines
+│   └── LICENSE                     MIT License
+│
+├── 🐍 Source Code
+│   └── src/imagenormaliser/
+│       ├── __init__.py             Package initialization (v0.1.0)
+│       ├── py.typed                Type hints marker
+│       │
+│       ├── 📁 config/              Configuration Layer
+│       │   ├── __init__.py
+│       │   └── settings.py         [TO IMPLEMENT] Pydantic settings
+│       │
+│       ├── 📁 core/                Business Logic Layer
+│       │   ├── __init__.py
+│       │   ├── normalizer.py       [TO IMPLEMENT] Resolution normalization
+│       │   └── cleaner.py          [TO IMPLEMENT] Text removal with IOPaint
+│       │
+│       ├── 📁 services/            Service Layer (DI)
+│       │   ├── __init__.py
+│       │   └── image_service.py    [TO IMPLEMENT] High-level API
+│       │
+│       ├── 📁 utils/               Utilities
+│       │   ├── __init__.py
+│       │   ├── image_utils.py      [TO IMPLEMENT] Image operations
+│       │   └── validators.py       [TO IMPLEMENT] Input validation
+│       │
+│       └── cli.py                  [TO IMPLEMENT] CLI interface
+│
+├── 🧪 Tests
+│   └── tests/
+│       ├── __init__.py
+│       ├── test_config.py          [TO IMPLEMENT]
+│       ├── test_normalizer.py      [TO IMPLEMENT]
+│       ├── test_cleaner.py         [TO IMPLEMENT]
+│       ├── test_service.py         [TO IMPLEMENT]
+│       └── test_cli.py             [TO IMPLEMENT]
+│
+└── 📁 docs/                        Additional documentation (if needed)
+
+═══════════════════════════════════════════════════════════════
+
+⭐ KEY FILES FOR YOUR PROJECT STACK:
+
+1. pyproject.toml
+   - Python: >=3.10,<3.13
+   - IOPaint: >=1.6.0
+   - NumPy: >=1.23.0,<2.0.0 (⚠️ Locked to 1.x)
+   - All dependencies with upper bounds
+
+2. .env.example
+   - INPAINT_DEVICE=cpu (for Intel Mac)
+   - INPAINT_MODEL=lama (efficient)
+   - NUM_WORKERS=2 (for 16GB RAM)
+
+3. Tool Configurations (all target Python 3.10)
+   - Ruff: target-version = "py310"
+   - Black: target-version = ["py310"]
+   - MyPy: python_version = "3.10"
+
+═══════════════════════════════════════════════════════════════
+
+📊 DEPENDENCY HIGHLIGHTS:
+
+Core Stack:
+  iopaint>=1.6.0                    ← Your requirement
+  torch>=2.0.0,<2.5.0              ← Compatible range
+  numpy>=1.23.0,<2.0.0             ← ⚠️ CRITICAL: No 2.x support
+  pillow>=9.5.0,<11.0.0            ← Python 3.10 compatible
+
+Configuration:
+  pydantic>=2.0.0,<3.0.0           ← Data validation
+  dependency-injector>=4.41.0      ← DI container
+
+Tools:
+  black, ruff, mypy, pytest        ← All configured for Python 3.10
+
+═══════════════════════════════════════════════════════════════
+
+🎯 ARCHITECTURE PRINCIPLES:
+
+✓ SOLID - Single Responsibility, Open/Closed, Liskov, Interface Segregation, DI
+✓ DRY - Don't Repeat Yourself
+✓ KISS - Keep It Simple, Stupid
+✓ Type Hints - Full type coverage
+✓ Dependency Injection - Testable and maintainable
+
+═══════════════════════════════════════════════════════════════
+
+🚀 READY FOR IMPLEMENTATION!
+
+Follow PROJECT_SETUP.md for detailed implementation roadmap.
