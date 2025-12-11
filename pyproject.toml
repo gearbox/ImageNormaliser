@@ -1,6 +1,6 @@
 [project]
 name = "imagenormaliser"
-version = "0.1.1"
+version = "0.1.2"
 description = "Normalises images resolution and cleans text inscriptions"
 readme = "README.md"
 requires-python = ">=3.10,<3.13"
@@ -22,21 +22,17 @@ classifiers = [
 dependencies = [
     # Core image processing and inpainting (IOPaint 1.6.0+)
     "iopaint>=1.6.0",
-
     # Image processing libraries (compatible with Python 3.10)
     "pillow>=9.5.0,<11.0.0",
     "opencv-python>=4.7.0,<5.0.0",
     "numpy>=1.23.0,<2.0.0",
-
     # Deep learning frameworks (compatible with IOPaint 1.6.0)
     "torch>=2.0.0,<2.5.0",
     "torchvision>=0.15.0,<0.20.0",
-
     # Configuration and dependency injection
     "pydantic>=2.0.0,<3.0.0",
     "pydantic-settings>=2.0.0,<3.0.0",
     "dependency-injector>=4.41.0,<5.0.0",
-
     # Logging and utilities
     "loguru>=0.6.0,<1.0.0",
     "python-dotenv>=1.0.0,<2.0.0",
